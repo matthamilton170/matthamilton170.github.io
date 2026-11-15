@@ -96,3 +96,41 @@ footer {
   padding: var(--space-s) var(--space-m);
   z-index: 10;
 }
+
+.lead {
+  font-size: 1.3rem;
+  color: var(--color-primary-dark);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--space-m);
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d0d5da;
+  border-top: 4px solid var(--color-primary);
+  border-radius: 6px;
+  padding: var(--space-m);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.button {
+  display: inline-block;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-family: var(--font-ui);
+  text-decoration: none;
+  padding: var(--space-s) var(--space-m);
+  border-radius: 4px;
+}
+
+.button:hover,
+.button:focus {
+  background: var(--color-primary-dark);
+}
