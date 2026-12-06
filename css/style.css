@@ -134,3 +134,25 @@ footer {
 .button:focus {
   background: var(--color-primary-dark);
 }
+
+main.wide {
+  max-width: 60rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-m);
+}
+
+@media (max-width: 40rem) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.citation {
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  margin-top: 0;
+}
